@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(superclaude install:*)",
+      "Bash(pip install:*)",
+      "Bash(SuperClaude install)",
+      "Bash(python:*)",
+      "Bash(SuperClaude install --yes --components core modes commands agents)",
+      "Bash(cat:*)",
+      "Bash(node:*)",
+      "Bash(SuperClaude --version)",
+      "Read(//c/Users/sdisd/.claude/**)",
+      "Bash(SuperClaude --help)",
+      "Bash(SuperClaude install --yes --components all)",
+      "SlashCommand(/sc:help)",
+      "Bash(npm init:*)",
+      "Bash(npx tailwindcss init:*)",
+      "Bash(npm run dev:*)",
+      "Bash(npm uninstall:*)",
+      "Bash(npx:*)",
+      "Bash(npm run build:*)",
+      "Bash(taskkill:*)",
+      "Bash(git init:*)",
+      "Bash(git remote add:*)",
+      "Bash(git add:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
